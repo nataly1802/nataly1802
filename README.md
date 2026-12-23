@@ -1,11 +1,11 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/topo-celular.svg">
-  <img src="assets/topo.svg" width="100%" alt="Nataly Gutierrez, em busca de estágio em desenvolvimento web. Um editor escreve código e um navegador monta a página com as tecnologias e os projetos Grey's Universe, CoffeeTech e CruzaChip.">
+  <img src="assets/topo.svg" width="100%" alt="Nataly Gutierrez, em busca de estágio em TI. Um editor escreve código e um navegador monta a página com as tecnologias e os projetos Grey's Universe, CoffeeTech e CruzaChip.">
 </picture>
 
 ## Oi, eu sou a Nataly
 
-Gosto de fazer sites completos: a tela que a pessoa usa, a API que responde e o banco que guarda os dados. Estou em busca do meu **primeiro estágio em desenvolvimento web**.
+Gosto de fazer sites completos: a tela que a pessoa usa, a API que responde e o banco que guarda os dados. Estou em busca do meu **primeiro estágio em TI**, aberta a áreas como desenvolvimento, dados e suporte.
 
 **Vamos conversar?** [gutierreznataly723@gmail.com](mailto:gutierreznataly723@gmail.com)
 
