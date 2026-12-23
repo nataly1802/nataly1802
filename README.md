@@ -7,7 +7,7 @@
 
 Gosto de fazer sites completos: a tela que a pessoa usa, a API que responde e o banco que guarda os dados. Estou em busca do meu **primeiro estágio em TI**, aberta a áreas como desenvolvimento, dados e suporte.
 
-**Vamos conversar?** [gutierreznataly723@gmail.com](mailto:gutierreznataly723@gmail.com)
+**Vamos conversar?** [LinkedIn](https://www.linkedin.com/in/nataly-gutierrez-a2a5a6272/) · [gutierreznataly723@gmail.com](mailto:gutierreznataly723@gmail.com)
 
 ## Projetos
 
